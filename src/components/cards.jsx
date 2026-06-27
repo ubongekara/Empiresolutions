@@ -1,3 +1,10 @@
+import ScreenShot1 from "../assets/screenshot1.jpeg";
+import ScreenShot2 from "../assets/screenshot2.jpeg";
+import ScreenShot3 from "../assets/screenshot3.jpeg";
+import ScreenShot4 from "../assets/screenshot4.jpeg";
+import ScreenShot5 from "../assets/screenshot5.jpeg";
+import ScreenShot6 from "../assets/screenshot6.jpeg";
+
 function Card() {
   return (
     <>
@@ -64,7 +71,7 @@ function Card() {
             </div>
           </div>
 
-          <div className="border border-b-[#362417] font-body border-t-[#362417] hover:shadow-md shadow-[#362417] rounded-lg px-5 md:px-9 py-8 md:py-10">
+          <div className="border border-red-500 bg-red-500/10 font-body border-t-[#362417] hover:shadow-md shadow-[#362417] rounded-lg px-5 md:px-9 py-8 md:py-10">
             <h1 className="text-5xl mb-3 opacity-30 font-body ">04</h1>
             <h2 className="text-xl md:text-2xl mb-2 uppercase font-bold font-body">
               Action Plan + We Begin Your Disputes
@@ -78,8 +85,8 @@ function Card() {
             </p>
           </div>
 
-          <div className="border border-[#362417] font-body  hover:shadow-md shadow-[#362417] rounded-xl px-5 md:px-9 py-8 md:py-10">
-            <h1 className="text-5xl mb-3 opacity-100 text-[#ee6707] font-body ">
+          <div className="border bg-red-500/10 border-red-500 font-body  hover:shadow-md shadow-[#362417] rounded-xl px-5 md:px-9 py-8 md:py-10">
+            <h1 className="text-5xl mb-3 opacity-100 text-red-500 font-body ">
               !
             </h1>
             <h2 className="text-xl text-[#F1DABF] md:text-2xl mb-2 uppercase font-bold font-body">
@@ -98,15 +105,42 @@ function Card() {
 
       <div className="bg-[#000000] px-5 md:px-8 py-10">
         <h1 className="text-3xl font-head md:text-5xl mb-7">Client Success</h1>
-        <div className="flex flex-col items-center gap-5 md:flex-row ">
-          <div className="border w-full border-[#F1DABF] flex justify-center items-center p-20 rounded-md text-center">
-            <h2>Screenshot 1</h2>
+        <div className="grid  md:grid-cols-3 items-center justify-center gap-5 ">
+          <div className="overflow-hidden h-89 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot1}
+              className="w-full object-cover h-full object-center rounded-lg"
+            />
           </div>
-          <div className="border w-full border-[#F1DABF] flex justify-center items-center p-20 rounded-md text-center">
-            <h2>Screenshot 1</h2>
+          <div className="border overflow-hidden h-90 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot2}
+              className="w-full object-cover h-full object-center rounded-lg"
+            />
           </div>
-          <div className="border w-full border-[#F1DABF] flex justify-center items-center p-20 rounded-md text-center">
-            <h2>Screenshot 1</h2>
+          <div className="border overflow-hidden h-90 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot3}
+              className="w-full h-full object-cover object-center rounded-lg"
+            />
+          </div>
+          <div className="border overflow-hidden h-90 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot4}
+              className="w-full h-full object-cover object-center rounded-lg"
+            />
+          </div>
+          <div className="border overflow-hidden h-90 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot5}
+              className="w-full h-full object-cover object-center rounded-lg"
+            />
+          </div>
+          <div className="border overflow-hidden h-90 w-full border-[#F1DABF] flex justify-center items-center rounded-md text-center">
+            <img
+              src={ScreenShot6}
+              className="w-full h-full object-cover object-center rounded-lg"
+            />
           </div>
         </div>
       </div>

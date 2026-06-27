@@ -18,14 +18,20 @@ function Hero() {
             Being a father comes with enough on his plate. Don’t let your credit
             be the thing standing in your way.
           </p>
-          <div className="bg-[black] border-[#F1DABF]  w-fit border px-6 py-5 rounded-2xl mt-4">
-            <h1 className="text-4xl font-bold">$169</h1>
-            <h2 className="text-2xl font-semibold">
+          <div className="bg-[black] border-[#F1DABF]  w-fit border px-8 py-8 rounded-2xl mt-4">
+            <h1 className="text-7xl font-bold mb-3 text-[#F1DABF]">$159</h1>
+            <h2 className="text-2xl uppercase text-[#F1DABF] tracking-wide mb-5 font-semibold">
               3 months of credit disputes
             </h2>
             <p className="text-md text-neutral-200">
               For inaccurate, outdated, or unverifiable items impacting your
               credit.
+            </p>
+            <div className="bg-[#F1DABF] mt-4 rounded-lg font-bold font-body uppercase text-black px-3 py-6">
+              Claim my father's day special
+            </div>
+            <p className="uppercase mt-4 text-lg font-bold">
+              secure your spot today! Under it
             </p>
           </div>
 
